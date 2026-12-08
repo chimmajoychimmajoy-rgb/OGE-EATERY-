@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JAMES EATERY - Delicious Lagos Food | Design by Sonia Web Dev Global</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff5ef;color:#222}
+header{background:#ff5a00;color:#fff;padding:20px;text-align:center}
+header h1{font-size:32px} header p{font-size:14px}
+.hero{background:#000;color:#fff;padding:25px 15px;text-align:center}
+.hero h2{font-size:26px;color:#ffcc00}
+.btn{display:inline-block;padding:12px 22px;border-radius:25px;text-decoration:none;font-weight:bold;margin:5px}
+.green{background:#25D366;color:#fff} .white{background:#fff;color:#ff5a00} .black{background:#000;color:#fff} .blue{background:#4285F4;color:#fff} .pink{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff}
+.section{padding:18px 15px}
+.card{background:#fff;padding:15px;border-radius:15px;margin:12px 0;box-shadow:0 2px 10px rgba(0,0,0,.08);text-align:center}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:12px}
+.card h3{margin:10px 0 5px} .price{color:#ff5a00;font-weight:bold;font-size:18px}
+input,select{width:100%;padding:12px;border-radius:8px;border:1px solid #ddd;margin:5px 0}
+footer{background:#111;color:#fff;padding:20px;text-align:center;font-size:13px}
+.float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;z-index:99}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🍽️ JAMES EATERY</h1>
+<p>Delicious Lagos Food - Fresh & Fast Delivery</p>
+<p>Design by Sonia Web Dev Global</p>
+</header>
+
+<div class="hero">
+<h2>Welcome To James Eatery, Lekki!</h2>
+<p>Best Jollof, Amala, Pounded Yam, Pepper Soup in Lagos</p><br>
+<a class="btn green" href="#menu">🍔 View Menu</a>
+<a class="btn white" href="#booking">📅 Book A Table</a>
+<a class="btn pink" href="https://instagram.com/james.eatery.lagos" target="_blank">📸 Instagram</a>
+</div>
+
+<!-- OPENING HOURS -->
+<div class="section" style="text-align:center">
+<div class="card">
+<h2 style="color:#ff5a00">⏰ OPENING & CLOSING HOURS</h2>
+<p style="margin-top:10px"><b>Monday - Friday:</b> 8:00 AM - 10:00 PM <span style="background:#25D366;color:#fff;padding:2px 8px;border-radius:10px;font-size:11px">OPEN NOW</span></p>
+<p><b>Saturday:</b> 9:00 AM - 11:00 PM</p>
+<p><b>Sunday:</b> 10:00 AM - 9:00 PM</p>
+<p><b>Public Holiday:</b> 10:00 AM - 8:00 PM</p>
+<p style="font-size:13px;color:#666">Kitchen Closes 30 Mins Before Closing | Delivery 8am - 9:30pm</p>
+<a class="btn green" href="https://wa.me/2349068070845?text=Hello%20James%20Eatery%2C%20are%20you%20open%20now%3F">Check If We Are Open ✅</a>
+</div>
+</div>
+
+<!-- GOOGLE MAP -->
+<div class="section" style="text-align:center">
+<h2 style="color:#ff5a00">📍 FIND US ON GOOGLE MAP</h2>
+<p>12 Admiralty Way, Lekki Phase 1, Lagos, Nigeria</p>
+<iframe src="https://www.google.com/maps?q=Admiralty+Way+Lekki+Phase+1+Lagos&output=embed" width="100%" height="300" style="border:0;border-radius:15px;margin-top:10px" loading="lazy"></iframe><br>
+<a class="btn blue" href="https://www.google.com/maps/search/?api=1&query=Admiralty+Way+Lekki+Phase+1+Lagos" target="_blank">🗺️ Get Directions</a>
+</div>
+
+<!-- MENU - CHOP 1 TO 10 -->
+<div class="section" id="menu">
+<h2 style="text-align:center;color:#ff5a00">🍔 OUR MENU - CHOP 1 TO 10</h2>
+<div class="card"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800"><h3>CHOP 1: Jollof Rice + Chicken</h3><p>Delicious Lagos Jollof with Fried Chicken</p><p class="price">₦4,500</p><button class="btn green" onclick="order('CHOP 1 - Jollof Rice + Chicken - ₦4,500')">Order On WhatsApp</button> <button class="btn black" onclick="pay(4500,'CHOP 1 - Jollof Rice')">Pay Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800"><h3>CHOP 2: Amala + Ewedu + Goat Meat</h3><p>Hot Amala with Ewedu & Goat Meat</p><p class="price">₦5,500</p><button class="btn green" onclick="order('CHOP 2 - Amala + Ewedu - ₦5,500')">Order On WhatsApp</button> <button class="btn black" onclick="pay(5500,'CHOP 2 - Amala')">Pay Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"><h3>CHOP 3: Pounded Yam + Egusi</h3><p>Soft Pounded Yam & Rich Egusi Soup</p><p class="price">₦6,000</p><button class="btn green" onclick="order('CHOP 3 - Pounded Yam + Egusi - ₦6,000')">Order On WhatsApp</button> <button class="btn black" onclick="pay(6000,'CHOP 3 - Pounded Yam')">Pay Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=800"><h3>CHOP 4: Pepper Soup - Catfish</h3><p>Hot & Spicy Catfish Pepper Soup</p><p class="price">₦5,000</p><button class="btn green" onclick="order('CHOP 4 - Pepper Soup Catfish - ₦5,000')">Order On WhatsApp</button> <button class="btn black" onclick="pay(5000,'CHOP 4 - Pepper Soup')">Pay Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=800"><h3>CHOP 5: Fried Rice + Turkey</h3><p>Lagos Fried Rice with Turkey</p><p class="price">₦5,000</p><button class="btn green" onclick="order('CHOP 5 - Fried Rice + Turkey - ₦5,000')">Order On WhatsApp</button> <button class="btn black" onclick="pay(5000,'CHOP 5 - Fried Rice')">Pay Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800"><h3>CHOP 6: Ofada Rice + Ayamase</h3><p>Local Ofada with Ayamase Stew</p><p class="price">₦5,500</p><button class="btn green" onclick="order('CHOP 6 - Ofada Rice - ₦5,500')">Order On WhatsApp</button> <button class="btn black" onclick="pay(5500,'CHOP 6 - Ofada')">Pay Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800"><h3>CHOP 7: Nkwobi / Isi Ewu</h3><p>Spicy Nkwobi for Enjoyment</p><p class="price">₦6,500</p><button class="btn green" onclick="order('CHOP 7 - Nkwobi - ₦6,500')">Order On WhatsApp</button> <button class="btn black" onclick="pay(6500,'CHOP 7 - Nkwobi')">Pay Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=800"><h3>CHOP 8: Suya + Drinks</h3><p>Hot Suya with Cold Drink</p><p class="price">₦4,000</p><button class="btn green" onclick="order('CHOP 8 - Suya + Drinks - ₦4,000')">Order On WhatsApp</button> <button class="btn black" onclick="pay(4000,'CHOP 8 - Suya')">Pay Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1626074353765-517a681e40be?w=800"><h3>CHOP 9: Shawarma</h3><p>Chicken Shawarma with Cream</p><p class="price">₦3,500</p><button class="btn green" onclick="order('CHOP 9 - Shawarma - ₦3,500')">Order On WhatsApp</button> <button class="btn black" onclick="pay(3500,'CHOP 9 - Shawarma')">Pay Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800"><h3>CHOP 10: Small Chops + Chapman</h3><p>Small Chops Platter + Chapman</p><p class="price">₦7,000</p><button class="btn green" onclick="order('CHOP 10 - Small Chops - ₦7,000')">Order On WhatsApp</button> <button class="btn black" onclick="pay(7000,'CHOP 10 - Small Chops')">Pay Now</button></div>
+</div>
+
+<!-- TABLE BOOKING -->
+<div class="section" id="booking">
+<div class="card" style="text-align:left">
+<h2 style="text-align:center;color:#ff5a00">📅 BOOK A TABLE</h2>
+<p style="text-align:center">Birthday, Date, Family Dinner, Meeting</p>
+<input type="text" id="bookName" placeholder="Your Full Name">
+<input type="tel" id="bookPhone" placeholder="Your Phone Number">
+<select id="bookPersons"><option>2 People</option><option>4 People</option><option>6 People</option><option>10 People - Party</option><option>20 People - Birthday Party</option></select>
+<input type="date" id="bookDate"><input type="time" id="bookTime">
+<select id="bookReason"><option>Birthday</option><option>Date / Romantic Dinner</option><option>Family Dinner</option><option>Business Meeting</option><option>Just To Eat</option></select>
+<button class="btn green" style="width:100%;border:none" onclick="bookTable()">BOOK MY TABLE NOW ✅</button>
+</div>
+</div>
+
+<!-- REVIEWS -->
+<div class="section">
+<h2 style="text-align:center;color:#ff5a00">⭐ WHAT CUSTOMERS SAY</h2>
+<div class="card">⭐⭐⭐⭐⭐<p>"Best Jollof in Lekki! Delivery came in 25 mins"</p><b>- Ada, Lekki</b></div>
+<div class="card">⭐⭐⭐⭐⭐<p>"Amala was so hot and sweet. I will order again"</p><b>- Tunde, Ikeja</b></div>
+<div class="card">⭐⭐⭐⭐⭐<p>"Booked table for my birthday, they treated us like kings"</p><b>- Chioma, Ajah</b></div>
+<div class="card">⭐⭐⭐⭐⭐<p>"Pepper Soup is the best in Lagos!"</p><b>- Emeka, Lekki Phase 1</b></div>
+</div>
+
+<!-- PAYMENT PLACE -->
+<div class="section">
+<div class="card">
+<h2 style="color:#ff5a00">💳 PAYMENT PLACE - PAY NOW</h2>
+<p>Pay With Bank Transfer, Paystack, Opay, Or Pay On Delivery</p><br>
+<p><b>Bank:</b> James Eatery - 0123456789 - GTBank</p>
+<p><b>Opay:</b> 09068070845 - James Eatery</p><br>
+<button class="btn green" onclick="alert('Copy Account: 0123456789 GTBank - James Eatery')">Copy Account Number</button>
+</div>
+</div>
+
+<!-- SMALL SHOPS + PROPERTY CARD -->
+<div class="section">
+<div class="card"><h2>🏪 Small Shops Network</h2><p>James Eatery supplies small shops in Lekki, Ajah & Ikeja. Order in bulk and resell!</p><a class="btn green" href="https://wa.me/2349068070845?text=I%20want%20to%20join%20Small%20Shops%20Network">Join Small Shops</a></div>
+<div class="card"><h2>🏠 Property Card - Our Shop Location</h2><p>📍 12 Admiralty Way, Lekki Phase 1, Lagos</p><p>Shop For Rent / Lease Available Nearby - Call for inspection</p><a class="btn blue" href="https://wa.me/2349068070845?text=I%20want%20to%20see%20Property%20Card">View Property Card</a></div>
+</div>
+
+<!-- INSTAGRAM -->
+<div class="section" style="text-align:center">
+<a class="btn pink" href="https://instagram.com/james.eatery.lagos" target="_blank">📸 Follow Us On Instagram @james.eatery.lagos</a><br>
+<a class="btn black" href="https://instagram.com/james.eatery.lagos" target="_blank">📸 Instagram</a>
+<a class="btn green" href="https://wa.me/2349068070845">💬 WhatsApp</a>
+<a class="btn blue" href="https://www.google.com/maps/search/?api=1&query=Admiralty+Way+Lekki+Phase+1+Lagos" target="_blank">📍 Map</a>
+</div>
+
+<footer>
+<b>JAMES EATERY - Lekki Phase 1, Lagos</b><br>
+12 Admiralty Way, Lekki Phase 1, Lagos<br>
+Phone: 09068070845 | Open Daily 8am - 10pm<br><br>
+© 2026 Design by Sonia Web Dev Global
+</footer>
+
+<a class="float" href="https://wa.me/2349068070845?text=Hello%20James%20Eatery%2C%20I%20want%20to%20order">💬</a>
+
+<script>
+function order(food){window.open('https://wa.me/2349068070845?text='+encodeURIComponent('Hello James Eatery, I want to order: '+food),'_blank')}
+function pay(amount,name){var msg='Hello James Eatery, I want to pay ₦'+amount+' for '+name+'. Send me account details.';window.open('https://wa.me/2349068070845?text='+encodeURIComponent(msg),'_blank')}
+function bookTable(){
+var n=document.getElementById('bookName').value;var p=document.getElementById('bookPhone').value;var pe=document.getElementById('bookPersons').value;var d=document.getElementById('bookDate').value;var t=document.getElementById('bookTime').value;var r=document.getElementById('bookReason').value;
+if(!n||!p||!d){alert('Please fill Name, Phone and Date');return;}
+var msg='Hello James Eatery, I want to BOOK A TABLE! Name: '+n+' Phone: '+p+' People: '+pe+' Date: '+d+' Time: '+t+' Reason: '+r;
+window.open('https://wa.me/2349068070845?text='+encodeURIComponent(msg),'_blank')}
+</script>
+</body>
+</html>
